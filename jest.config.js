@@ -9,5 +9,6 @@ module.exports = {
     '<rootDir>/test/components/',
     '<rootDir>/test/pages/',
     '<rootDir>/test/e2e/',
+    '<rootDir>/test/a11y'
   ]
 };
