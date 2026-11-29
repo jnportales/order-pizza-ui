@@ -46,10 +46,11 @@ docker:publish:
     # image tage to include branch name and short commit sha
     IMAGE_TAG: $CI_COMMIT_REF_SLUG-$CI_COMMIT_SHORT_SHA
   rules:
-    # on tag pipeline use CI tag for image tag
+    # on tag pipeline use CI tag for image tag and B2B API production port is 7000
     - if: $CI_COMMIT_TAG
       variables:
         IMAGE_TAG: $CI_COMMIT_TAG
+        B2B_API_PORT: 7000
     - when: always
   stage: publish
   script:                    #registry.gitlab.com/group/project

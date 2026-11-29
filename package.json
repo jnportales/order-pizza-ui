@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "NODE_ENV=development webpack serve --mode=development",
+    "start": "B2B_API_PORT=7070 NODE_ENV=development webpack serve --mode=development",
     "build": "NODE_ENV=production webpack --mode=production",
     "test": "jest",
     "test:jsdom": "jest --config=./jest.jsdom.config.js",

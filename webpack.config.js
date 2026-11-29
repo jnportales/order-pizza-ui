@@ -1,4 +1,5 @@
 const path = require('path');
+const webpack = require('webpack');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 
 module.exports = {
@@ -27,6 +28,9 @@ module.exports = {
     ],
   },
   plugins: [
+    new webpack.DefinePlugin({
+      'process.env.B2B_API_PORT': JSON.stringify(process.env.B2B_API_PORT || 7070),
+    }),
     new HtmlWebpackPlugin({
       template: './index.html',
     }),
