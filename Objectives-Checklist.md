@@ -40,6 +40,6 @@
 - [x] **Final Polish**
     - [x] Final UI/UX review.
     - [x] Verify all requirements from `Objectives.md` are met.
-- [ ] **Documentation**
-    - [ ] Update README.md with needed documentation
-    - [ ] Document the use of AI tools and architectural decisions.
+- [x] **Documentation**
+    - [x] Update README.md with needed documentation
+    - [x] Document the use of AI tools and architectural decisions.

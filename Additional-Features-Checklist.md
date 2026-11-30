@@ -18,4 +18,4 @@ This is a list of addtional features that come to mind when working on this proj
   - [x] configure deployment using docker-compose on appserver
 - [x] functional testing data improvement
   - vendor api does not allow orders with the same exact data so functional tests fail if data is not varied
-- [x] create and integrat with B2B layer API
+- [x] create and integrate with B2B layer API
