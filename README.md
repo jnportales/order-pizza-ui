@@ -45,3 +45,20 @@ This are notable tools, but not an inclusive list
 AI development methodology was iterative, not one-shot. The approach was a paired-programming style between AI and myself. We established the checklists mentioned above and worked through the checklist items one-by-one. AI was used to create the majority of the code in the infancy of the project, then I would come behind it and rewrite, refactor, or polish the AI's code output. Once initial project structure was established we switched roles. I would write some of the code, and use the AI to research possible solutions, check my output, or make suggestions for improvements. When switching back to AI-coding I would refine AI plans before implementing and still polishing once AI delivered code. Unit Tests, Functional Tests, and A11y Tests were wrtitten by me, but I did use AI (Google Search) research questions I had.
 
 The majority of the Gitlab CI/CD configs, Docker/Compose configs, and build server and app server setup was written and configured mainly by me. I used AI to research and propose suggestions, but because these configurations were so small I opted to write them myself rather than polish AI output.
+
+# Usage
+To run this locally clone the repository, install npm dependencies, and start the server.
+```bash
+npm install
+npm start
+```
+Web application will be served at localhost (127.0.0.1) on port 8080. Example http://localhost:8080.
+In order to fully use the application you will need to clone and follow each respective README.Md to run the following as well:
+* https://github.com/jnportales/order-pizza-b2b-api
+* https://github.com/ryan-jeffords-heb/order-pizza-api
+  * for a python3 version of order-pizza-api use https://github.com/jnportales/order-pizza-api
+
+With the full environment up, functional tests can be run with:
+```bash
+npm run tpm:wdio
+```
