@@ -12,8 +12,10 @@ This are notable tools, but not an inclusive list
 * IDE: Codium
 * Language: Javascript/html
 * VCS and repository: Git and Github.com
+  * [https://github.com/jnportales/order-pizza-ui/](source repo: order-pizza-ui)
 * CI/CD Platform: Gitlab.com
   * Container Registry: Gitlab.com
+  * [https://gitlab.com/order-pizza-demo/order-pizza-ui/-/pipelines](CI/CD for order-pizza-ui)
 * JS Runtime Environment: NodeJS
 * Software Image Management and Container Orchestration: Docker; Docker Compose;
   * html web server: Containerized NGINX
