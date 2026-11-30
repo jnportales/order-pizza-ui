@@ -19,9 +19,7 @@ This are notable tools, but not an inclusive list
   * html web server: Containerized NGINX
 
 # Testing Tools and Practices
-* Unit Testing
-  * Jest Js
-* React Component Testing
+* Unit and React Component Testing
   * Jest Js
 * Functional Testing
   * Webdriverio
@@ -42,6 +40,6 @@ This are notable tools, but not an inclusive list
     * gemini 3.5 Flash Lite
 
 # Development Methodology
-AI development methodology was iterative, not one-shot. The approach was a paired-programming style with AI. We established the checklists mentioned above and worked through the checklist items one-by-one, sometimes even iterating on smaller tasks of each checklist item. AI was used to create the majority of the code in the infancy of the project, then I would come behind it and rewrite, refactor, or polish the AI's code output. Once a majority of the code was established, then we switched roles. I would write some of the code, and use the AI to research possible solutions, check my output, or make suggestions for improvements.
+AI development methodology was iterative, not one-shot. The approach was a paired-programming style between AI and myself. We established the checklists mentioned above and worked through the checklist items one-by-one. AI was used to create the majority of the code in the infancy of the project, then I would come behind it and rewrite, refactor, or polish the AI's code output. Once initial project structure was established we switched roles. I would write some of the code, and use the AI to research possible solutions, check my output, or make suggestions for improvements. When switching back to AI-coding I would refine AI plans before implementing and still polishing once AI delivered code.
 
-It's worth noting that the majority of the Gitlab CI/CD configs, Docker/Compose configs, and build server and app server setup written and 
+It's worth noting that the majority of the Gitlab CI/CD configs, Docker/Compose configs, and build server and app server setup was written and configured mainly by me. I used AI to research and propose suggestions, but because these configurations were so small I opted to write them myself rather than polish AI output.
